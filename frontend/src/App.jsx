@@ -7,7 +7,7 @@ import Dashboard from './pages/Dashboard';
 import ForgotPassword from './pages/ForgotPassword';
 import ResetPassword from './pages/ResetPassword';
 
-// Logged-in users shouldn't see login/register
+// Logged-in users shouldn't see login/register 
 function GuestRoute({ children }) {
   const { user, loading } = useAuth();
   if (loading) return <p className="center">Loading...</p>;
