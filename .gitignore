@@ -1,0 +1,16 @@
+# Dependencies and build output (can be recreated with npm install / npm run build)
+node_modules/
+dist/
+
+# Secrets: never commit these. .env.example is safe and stays tracked.
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Local editor, AI assistant and OS files
+.vscode/
+CLAUDE.md
+.DS_Store
